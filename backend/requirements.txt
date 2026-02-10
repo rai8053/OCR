@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+easyocr
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pydantic
+python-dotenv
+torch
+torchvision
+torchaudio

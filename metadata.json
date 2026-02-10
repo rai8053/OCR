@@ -1,0 +1,7 @@
+{
+  "name": "SnapSolve AI",
+  "description": "OCR-RAG engine for scanning question papers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
